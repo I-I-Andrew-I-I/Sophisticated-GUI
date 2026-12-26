@@ -26,7 +26,7 @@
 
 > **Release Notice:** **`2027.1-NeoForge`** (Minecraft `1.21.1`) releases on **January 1, 2027**. Until then, the current live `1.21.1` build on Modrinth is `2026.8.1-NeoForge`.
 
-![Sophisticated GUI 2027.1 Preview — Multitasker Mode with 4 open backpacks](https://raw.githubusercontent.com/wiki/I-I-Andrew-I-I/Sophisticated-GUI/images/multitasker-4-backpacks-overview.png)
+![Sophisticated GUI 2027.1 Preview — Multitasker Mode with 4 open backpacks](https://raw.githubusercontent.com/wiki/I-I-Andrew-I-I/Sophisticated-GUI/images/multitasker-4-backpacks-overview.png?v=2)
 
 ---
 
