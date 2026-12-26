@@ -20,8 +20,6 @@
 
 ---
 
-![Sophisticated GUI Banner](.github/banner.png)
-
 ## Overview
 
 **Sophisticated GUI** is an add-on for **Sophisticated Backpacks** that attaches a live, interactive backpack panel beside supported container and workstation screens. It supports item picking, splitting, dragging, oversized stack upgrades, live filtering (`@mod`, `#tag`), server-synchronized sorting, multi-backpack switching, **Multitasker Mode** (1–4 concurrent panels on `1.21.1` NeoForge), modular resource pack theming, and smart overlap avoidance.
