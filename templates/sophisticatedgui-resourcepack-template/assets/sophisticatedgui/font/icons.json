@@ -1,0 +1,144 @@
+{
+  "providers": [
+    {
+      "type": "bitmap",
+      "file": "sophisticatedgui:gui/config_icons/offset_vertical.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": ["\uE001"]
+    },
+    {
+      "type": "bitmap",
+      "file": "sophisticatedgui:gui/config_icons/offset_horizontal.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": ["\uE002"]
+    },
+    {
+      "type": "bitmap",
+      "file": "sophisticatedgui:gui/config_icons/tab_settings.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": ["\uE003"]
+    },
+    {
+      "type": "bitmap",
+      "file": "sophisticatedgui:gui/config_icons/tab_mod_support.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": ["\uE004"]
+    },
+    {
+      "type": "bitmap",
+      "file": "sophisticatedgui:gui/config_icons/tab_experimental.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": ["\uE005"]
+    },
+    {
+      "type": "bitmap",
+      "file": "sophisticatedgui:gui/config_icons/legacy_pagination.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": ["\uE006"]
+    },
+    {
+      "type": "bitmap",
+      "file": "sophisticatedgui:gui/config_icons/shift_click_transfer.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": ["\uE007"]
+    },
+    {
+      "type": "bitmap",
+      "file": "sophisticatedgui:gui/config_icons/slot.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": ["\uE009"]
+    },
+    {
+      "type": "bitmap",
+      "file": "sophisticatedgui:gui/config_icons/remember_state.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": ["\uE00A"]
+    },
+    {
+      "type": "bitmap",
+      "file": "sophisticatedgui:gui/config_icons/remember_backpack.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": ["\uE00B"]
+    },
+    {
+      "type": "bitmap",
+      "file": "sophisticatedgui:gui/config_icons/open_by_default.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": ["\uE00C"]
+    },
+    {
+      "type": "bitmap",
+      "file": "sophisticatedgui:gui/config_icons/smooth_animations.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": ["\uE00D"]
+    },
+    {
+      "type": "bitmap",
+      "file": "sophisticatedgui:gui/config_icons/player_inventory.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": ["\uE00E"]
+    },
+    {
+      "type": "bitmap",
+      "file": "sophisticatedgui:gui/config_icons/backpack.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": ["\uE00F"]
+    },
+    {
+      "type": "bitmap",
+      "file": "sophisticatedgui:gui/config_icons/toggle_indicator.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": ["\uE010"]
+    },
+    {
+      "type": "bitmap",
+      "file": "sophisticatedgui:gui/config_icons/quick_actions.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": ["\uE013"]
+    },
+    {
+      "type": "bitmap",
+      "file": "sophisticatedgui:gui/config_icons/button_multitasker.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": ["\uE014"]
+    },
+    {
+      "type": "bitmap",
+      "file": "sophisticatedgui:gui/config_icons/button_normal.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": ["\uE015"]
+    },
+    {
+      "type": "bitmap",
+      "file": "sophisticatedgui:gui/config_icons/left_switcher_arrow.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": ["\uE016"]
+    },
+    {
+      "type": "bitmap",
+      "file": "sophisticatedgui:gui/config_icons/right_switcher_arrow.png",
+      "ascent": 8,
+      "height": 9,
+      "chars": ["\uE017"]
+    }
+  ]
+}

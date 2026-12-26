@@ -1,0 +1,233 @@
+{
+  "colors": {
+    "DEFAULT": {
+      "panelColor": "#96472B",
+      "slotColor": "#843F25",
+      "textColor": "#FFFFFF",
+      "dropShadow": true,
+      "buttonTextColor": "#FFFFFF",
+      "buttonDropShadow": true,
+      "buttonHoverTextColor": "#FFFFFF",
+      "buttonHoverDropShadow": true
+    },
+    "WHITE": {
+      "panelColor": "#ECECE8",
+      "slotColor": "#B4B4AF",
+      "textColor": "#404040",
+      "dropShadow": false,
+      "buttonTextColor": "#404040",
+      "buttonDropShadow": false,
+      "buttonHoverTextColor": "#404040",
+      "buttonHoverDropShadow": false
+    },
+    "ORANGE": {
+      "panelColor": "#C77A42",
+      "slotColor": "#925429",
+      "textColor": "#FFFFFF",
+      "dropShadow": true,
+      "buttonTextColor": "#FFFFFF",
+      "buttonDropShadow": true,
+      "buttonHoverTextColor": "#FFFFFF",
+      "buttonHoverDropShadow": true
+    },
+    "MAGENTA": {
+      "panelColor": "#A95EA2",
+      "slotColor": "#7A3F74",
+      "textColor": "#FFFFFF",
+      "dropShadow": true,
+      "buttonTextColor": "#FFFFFF",
+      "buttonDropShadow": true,
+      "buttonHoverTextColor": "#FFFFFF",
+      "buttonHoverDropShadow": true
+    },
+    "LIGHT_BLUE": {
+      "panelColor": "#5D9EBA",
+      "slotColor": "#3F738A",
+      "textColor": "#FFFFFF",
+      "dropShadow": true,
+      "buttonTextColor": "#FFFFFF",
+      "buttonDropShadow": true,
+      "buttonHoverTextColor": "#FFFFFF",
+      "buttonHoverDropShadow": true
+    },
+    "YELLOW": {
+      "panelColor": "#CEB256",
+      "slotColor": "#967F36",
+      "textColor": "#404040",
+      "dropShadow": false,
+      "buttonTextColor": "#FFFFFF",
+      "buttonDropShadow": true,
+      "buttonHoverTextColor": "#FFFFFF",
+      "buttonHoverDropShadow": true
+    },
+    "LIME": {
+      "panelColor": "#7AA848",
+      "slotColor": "#55782F",
+      "textColor": "#FFFFFF",
+      "dropShadow": true,
+      "buttonTextColor": "#FFFFFF",
+      "buttonDropShadow": true,
+      "buttonHoverTextColor": "#FFFFFF",
+      "buttonHoverDropShadow": true
+    },
+    "PINK": {
+      "panelColor": "#CA8298",
+      "slotColor": "#9A5A6E",
+      "textColor": "#FFFFFF",
+      "dropShadow": true,
+      "buttonTextColor": "#FFFFFF",
+      "buttonDropShadow": true,
+      "buttonHoverTextColor": "#FFFFFF",
+      "buttonHoverDropShadow": true
+    },
+    "GRAY": {
+      "panelColor": "#525A5D",
+      "slotColor": "#3C4346",
+      "textColor": "#FFFFFF",
+      "dropShadow": true,
+      "buttonTextColor": "#FFFFFF",
+      "buttonDropShadow": true,
+      "buttonHoverTextColor": "#FFFFFF",
+      "buttonHoverDropShadow": true
+    },
+    "LIGHT_GRAY": {
+      "panelColor": "#9D9D97",
+      "slotColor": "#757575",
+      "textColor": "#FFFFFF",
+      "dropShadow": true,
+      "buttonTextColor": "#FFFFFF",
+      "buttonDropShadow": true,
+      "buttonHoverTextColor": "#FFFFFF",
+      "buttonHoverDropShadow": true
+    },
+    "CYAN": {
+      "panelColor": "#46888A",
+      "slotColor": "#306264",
+      "textColor": "#FFFFFF",
+      "dropShadow": true,
+      "buttonTextColor": "#FFFFFF",
+      "buttonDropShadow": true,
+      "buttonHoverTextColor": "#FFFFFF",
+      "buttonHoverDropShadow": true
+    },
+    "PURPLE": {
+      "panelColor": "#814E9C",
+      "slotColor": "#5B3370",
+      "textColor": "#FFFFFF",
+      "dropShadow": true,
+      "buttonTextColor": "#FFFFFF",
+      "buttonDropShadow": true,
+      "buttonHoverTextColor": "#FFFFFF",
+      "buttonHoverDropShadow": true
+    },
+    "BLUE": {
+      "panelColor": "#4A5CA8",
+      "slotColor": "#344382",
+      "textColor": "#FFFFFF",
+      "dropShadow": true,
+      "buttonTextColor": "#FFFFFF",
+      "buttonDropShadow": true,
+      "buttonHoverTextColor": "#FFFFFF",
+      "buttonHoverDropShadow": true
+    },
+    "BROWN": {
+      "panelColor": "#835432",
+      "slotColor": "#5B3820",
+      "textColor": "#FFFFFF",
+      "dropShadow": true,
+      "buttonTextColor": "#FFFFFF",
+      "buttonDropShadow": true,
+      "buttonHoverTextColor": "#FFFFFF",
+      "buttonHoverDropShadow": true
+    },
+    "GREEN": {
+      "panelColor": "#5D7A36",
+      "slotColor": "#405623",
+      "textColor": "#FFFFFF",
+      "dropShadow": true,
+      "buttonTextColor": "#FFFFFF",
+      "buttonDropShadow": true,
+      "buttonHoverTextColor": "#FFFFFF",
+      "buttonHoverDropShadow": true
+    },
+    "RED": {
+      "panelColor": "#A14740",
+      "slotColor": "#76302B",
+      "textColor": "#FFFFFF",
+      "dropShadow": true,
+      "buttonTextColor": "#FFFFFF",
+      "buttonDropShadow": true,
+      "buttonHoverTextColor": "#FFFFFF",
+      "buttonHoverDropShadow": true
+    },
+    "BLACK": {
+      "panelColor": "#252529",
+      "slotColor": "#18181B",
+      "textColor": "#FFFFFF",
+      "dropShadow": true,
+      "buttonTextColor": "#FFFFFF",
+      "buttonDropShadow": true,
+      "buttonHoverTextColor": "#FFFFFF",
+      "buttonHoverDropShadow": true
+    },
+    "MIXED_GREEN": {
+      "panelColor": "#88964C",
+      "slotColor": "#58622D",
+      "textColor": "#404040",
+      "dropShadow": false,
+      "buttonTextColor": "#FFFFFF",
+      "buttonDropShadow": true,
+      "buttonHoverTextColor": "#FFFFFF",
+      "buttonHoverDropShadow": true
+    }
+  },
+  "searchBox": {
+    "textColor": "#EEEEEE",
+    "uneditableTextColor": "#888888",
+    "placeholderColor": "#555555"
+  },
+  "overlays": {
+    "darkFillerOverlay": "#38000000",
+    "disabledUpgradeOverlay": "#66000000",
+    "inaccessibleSlotOverlay": "#55201010",
+    "memorizedItemOverlay": "#88707070",
+    "quickCraftHighlight": "#7FFFFFFF",
+    "slotHoverHighlight": "#80FFFFFF",
+    "toastTextColor": "#FFFFAAAA",
+    "toastDropShadow": false
+  },
+  "configScreen": {
+    "titleColor": "#FFFFFF",
+    "activeTabTextColor": "#FFAA00",
+    "inactiveTabTextColor": "#E2E8F0",
+    "activeTabUnderline": "#FFFFAA00",
+    "viewportDivider": "#44FFFFFF",
+    "scrollbarTrack": "#66000000",
+    "scrollbarThumb": "#CCBBBBBB",
+    "valueOnColor": "#55FF88",
+    "valueOffColor": "#FF7777",
+    "resetButtonTextColor": "#FCA5A5",
+    "doneButtonTextColor": "#86EFAC",
+    "modSectionHeaderColor": "#93C5FD",
+    "modRowHoverBg": "#33FFFFFF",
+    "modBoxBg": "#440B1220",
+    "modBoxBorder": "#6638BDF8",
+    "modBoxHeaderColor": "#67E8F9",
+    "sliderZeroValueColor": "#CBD5E1",
+    "sliderSeparatorColor": "#94A3B8",
+    "accentAmber": "#F59E0B",
+    "textAmber": "#FCD34D",
+    "accentCyan": "#06B6D4",
+    "textCyan": "#67E8F9",
+    "accentBlue": "#3B82F6",
+    "textBlue": "#93C5FD",
+    "accentYellow": "#EAB308",
+    "textYellow": "#FEF08A",
+    "accentLavender": "#A855F7",
+    "textLavender": "#E9D5FF",
+    "accentPeach": "#F97316",
+    "textPeach": "#FDBA74",
+    "accentGreen": "#10B981",
+    "textGreen": "#6EE7B7"
+  }
+}
