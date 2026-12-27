@@ -6,27 +6,21 @@
   <p>Access and interact with your equipped backpacks directly inside chests, crafting stations, and other supported GUIs without cluttering your player inventory.</p>
 
   <p>
-    <a href="https://modrinth.com/mod/sophisticated-gui">
-      <img src="https://img.shields.io/badge/Download_on-Modrinth-30B27B?style=for-the-badge&logo=modrinth&logoColor=white" alt="Download on Modrinth" />
-    </a>
-    <a href="https://github.com/I-I-Andrew-I-I/Sophisticated-GUI/wiki">
-      <img src="https://img.shields.io/badge/Docs-GitHub_Wiki-1F6FEB?style=for-the-badge&logo=gitbook&logoColor=white" alt="GitHub Wiki" />
-    </a>
-    <a href="https://github.com/I-I-Andrew-I-I/Sophisticated-GUI/issues">
-      <img src="https://img.shields.io/badge/Issues-GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Issues" />
-    </a>
+    <a href="https://modrinth.com/mod/sophisticated-gui"><img src="https://img.shields.io/badge/Download_on-Modrinth-30B27B?style=for-the-badge&logo=modrinth&logoColor=white" alt="Download on Modrinth" /></a>
+    <a href="https://github.com/I-I-Andrew-I-I/Sophisticated-GUI/wiki"><img src="https://img.shields.io/badge/Docs-GitHub_Wiki-1F6FEB?style=for-the-badge&logo=gitbook&logoColor=white" alt="GitHub Wiki" /></a>
+    <a href="https://github.com/I-I-Andrew-I-I/Sophisticated-GUI/issues"><img src="https://img.shields.io/badge/Issues-GitHub-24292F?style=for-the-badge&logo=github&logoColor=white" alt="GitHub Issues" /></a>
   </p>
 </div>
 
 ---
+
+![Sophisticated GUI 2027.1 Preview — Multitasker Mode with 4 open backpacks](https://raw.githubusercontent.com/wiki/I-I-Andrew-I-I/Sophisticated-GUI/images/multitasker-4-backpacks-overview.png?v=2)
 
 ## Overview
 
 **Sophisticated GUI** is an add-on for **Sophisticated Backpacks** that attaches a live, interactive backpack panel beside supported container and workstation screens. It supports item picking, splitting, dragging, oversized stack upgrades, live filtering (`@mod`, `#tag`), server-synchronized sorting, multi-backpack switching, **Multitasker Mode** (1–4 concurrent panels on `1.21.1` NeoForge), modular resource pack theming, and smart overlap avoidance.
 
 > **Release Notice:** **`2027.1-NeoForge`** (Minecraft `1.21.1`) releases on **January 1, 2027**. Until then, the current live `1.21.1` build on Modrinth is `2026.8.1-NeoForge`.
-
-![Sophisticated GUI 2027.1 Preview — Multitasker Mode with 4 open backpacks](https://raw.githubusercontent.com/wiki/I-I-Andrew-I-I/Sophisticated-GUI/images/multitasker-4-backpacks-overview.png?v=2)
 
 ---
 
